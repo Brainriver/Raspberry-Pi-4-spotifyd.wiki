@@ -1,23 +1,23 @@
-# Install en configure Spotifyd on Raspberry Pi 4 Ubuntu 20.0.4.2 LTS
+Install en configure Spotifyd on Raspberry Pi 4 Ubuntu 20.0.4.2 LTS
 
 Source : https://spotifyd.github.io/spotifyd/installation/Raspberry-Pi.html
-
-Introduction
 
 
 Spotifyd
 Raspberry Pi install guide
 This guide will help you to install spotifyd on a Raspberry Pi 4 with Ubuntu 20.0.4.2 LTS and have it always running.
 
-Download
 Download the latest ARMv6 from https://github.com/Spotifyd/spotifyd/releases (use wget)
 
-Gunzip the file: 
+wget https://github.com/Spotifyd/spotifyd/releases/download/<latest-version>/spotifyd-linux-armv6-slim.tar.gz
+
+Gunzip 
 
 gunzip spotifyd-*.gz 
 
 You will now see a .tar file called spotifyd-*.tar.
-Unpak the tar file: 
+
+Tar
 
 tar xvf spotifyd-*.tar
 
